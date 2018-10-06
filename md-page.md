@@ -23,7 +23,7 @@ You can manually set a title using the <title> tag, if you don't if will use the
 It modifies any link, and checks the link again the current host, if it's a different link, or not relative it will add a `target="_blank"` to the link.
 
 ## Add underline to markdown
-Not sure why GitHub doesn't have this, but its nice
+Not sure why GitHub doesn't have this, but its nice `___underline___`
 
 ## Styles
 This add's some basic styles to the header. Mainly just changes the font family, and the minimal amount of styles for each of the markdown features
