@@ -26,7 +26,7 @@ It modifies any link, and checks the link again the current host, if it's a diff
 Not sure why GitHub doesn't have this, but its nice `___underline___`
 
 ## Styles
-This add's some basic styles to the header. Mainly just changes the font family, and the minimal amount of styles for each of the markdown features
+This adds some basic styles to the header. Mainly just changes the font family, and the minimal amount of styles for each of the markdown features
 
 ## Deeplink to ids
 Added a bit of code to be able to deep link to in page headers e.g http://oscarmorrison.com/md-page/#tables
