@@ -1,0 +1,40 @@
+# Why?
+
+I wanted to create a webpage from markdown with minimal effort, just through a script tag at the top of a page, and write pure markdown and it should work right out of the box
+
+# How?
+Just create a blank file `whatever.html` and add the script tag (currently version `<script src="https://cdn.rawgit.com/oscarmorrison/md-page/98d45dd1/md-page.js"></script>`) to the top of the page, then write markdown
+
+# What markdown?
+It uses GitHub flavour markdown https://guides.github.com/features/mastering-markdown/
+
+# How does that work?
+It pretty basic, all the custom code lives in https://github.com/oscarmorrison/md-page/blob/master/script.js
+but main it just adds some style, then use the amazing https://github.com/showdownjs/showdown to convert text from markdown to html and replaces that in the dom
+
+
+# Does it do anything else?
+Yep. I have added a couple of extra convenience features (mainly for my own use case)
+
+## Default title
+You can manually set a title using the <title> tag, if you don't if will use the first dom element (e.g a header if you start with a header)
+
+## Open external urls externally
+It modifies any link, and checks the link again the current host, if it's a different link, or not relative it will add a `target="_blank"` to the link.
+
+## Add underline to markdown
+Not sure why GitHub doesn't have this, but its nice
+
+## Styles
+This add's some basic styles to the header. Mainly just changes the font family, and the minimal amount of styles for each of the markdown features
+
+## Deeplink to ids
+Added a bit of code to be able to deep link to in page headers e.g http://oscarmorrison.com/md-page/#tables
+
+# Other resources
+
+## Converter library
+https://github.com/showdownjs/showdown
+
+## List of supported emojis
+https://github.com/showdownjs/showdown/wiki/Emojis
