@@ -22,7 +22,7 @@ It uses GitHub flavour markdown https://guides.github.com/features/mastering-mar
 
 # How does that work?
 It's pretty basic, all the custom code lives here https://github.com/oscarmorrison/md-page/blob/master/script.js
-but mainly it just adds some style, then uses the amazing https://github.com/showdownjs/showdown to convert text from markdown to html and replaces that in the dom
+but mainly it just adds some style, then uses the amazing https://github.com/showdownjs/showdown to convert text from markdown to html and replaces that in the dom (this is included in the md-page.js file)
 
 
 # Does it do anything else?
