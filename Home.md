@@ -3,7 +3,8 @@
 I wanted to create a webpage from markdown with minimal effort, just through a script tag at the top of a page, and write pure markdown and it should work right out of the box
 
 # How?
-Just create a blank file `whatever.html` and add the script tag (currently version `<script src="https://cdn.rawgit.com/oscarmorrison/md-page/98d45dd1/md-page.js"></script>`) to the top of the page, then write markdown
+Just create a blank file `whatever.html` and add the script tag (currently version `<script src="https://cdn.rawgit.com/oscarmorrison/md-page/c72eb9e9/md-page.js"></script><noscript>
+`) to the top of the page, then write markdown
 
 # What markdown?
 It uses GitHub flavour markdown https://guides.github.com/features/mastering-markdown/
