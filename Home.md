@@ -3,7 +3,7 @@
 I wanted to create a webpage from markdown with minimal effort, just through a script tag at the top of a page, and write pure markdown and it should work right out of the box. There are plenty of alternatives, and for most situations using something like jekyll or server side markdown will give a more consistent result, but setting this up takes some time/skill.
 
 # Use cases
-- For people who are not "tech savy" and but can write markdown. No learning hurdle, add a one line at top of page.
+- For people who are not "tech savy" but can write markdown. No learning hurdle, add a one line at top of page.
 - If you don't have server access
 - Minimal effort to get decent looking text on the web
 - Creating semi secure (hidden long by url) pages, such as http://oscarmorrison.com/md-page/oimasdoijasdmadeupurl-0123123#stuff-to-show-you
